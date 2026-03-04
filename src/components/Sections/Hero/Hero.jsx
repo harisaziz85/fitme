@@ -74,7 +74,7 @@ const Hero = ({setShowForm}) => {
               onClick={() => navigate('/payment')}
               className="inline-block mt-[60px] border border-[#E35D49] text-[#E35D49] poppins-medium text-sm lg:text[17px] cursor-pointer bg-[#fff] py-[10px] px-5 rounded-[8px]"
             >
-              Try FitMe Stylist Free
+              Payment
             </button>
 
             {/* YEH SAME RAHA */}
