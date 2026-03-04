@@ -68,24 +68,18 @@ const Hero = ({setShowForm}) => {
             No payment required. Early users get premium access for free.
           </p>
           <div className="flex gap-6">
-
-            {/* ✅ SIRF YEH BUTTON CHANGE HUA - navigate to /payment */}
-            
             <button
-              onClick={() => navigate('/payment')}
+              onClick={() => setShowForm(true)}
               className="inline-block mt-[60px] border border-[#E35D49] text-[#E35D49] poppins-medium text-sm lg:text[17px] cursor-pointer bg-[#fff] py-[10px] px-5 rounded-[8px]"
             >
-             Try FitMe Stylist
+              Try FitMe Stylist Free
             </button>
-
-            {/* YEH SAME RAHA */}
             <button
               onClick={() => setShowForm(true)}
               className="inline-block mt-[60px] text-[#fff] poppins-medium text-sm lg:text[17px] cursor-pointer bg-[#E35D49] py-[10px] px-5 rounded-[8px]"
             >
               Join Early Access Waitlist
             </button>
-
           </div>
         </div>
         <div className="w-full sm:w-[50%] h-[50vh] sm:h-[70vh] relative flex justify-end items-end bg-gradient-to-tl from-[#ac2d1929] via-[#fff] to-[#fff] rounded-[20px] pb-6 mt-2 sm:mt-14">
